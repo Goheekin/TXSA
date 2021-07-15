@@ -1,0 +1,15 @@
+https://buomsoo-kim.github.io/colab/2018/04/15/Colab-Importing-CSV-and-JSON-files-in-Google-Colab.md/#:~:text=Upload%20file&text=colab%20should%20be%20imported%20in,choose%20the%20file%20by%20clicking.
+
+
+
+from google.colab import files
+uploaded = files.upload()
+file_name = "sample01.txt"
+text = uploaded[file_name].decode("utf-8")
+print(text)
+
+
+from google.colab import drive
+drive.mount('/content/drive')
+text = open('/content/drive/My Drive/Colab Notebooks/sample01.txt')
+text1 = text.read()
